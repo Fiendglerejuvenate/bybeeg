@@ -1,0 +1,60 @@
+{
+  "name": "w3ag-audit",
+  "version": "0.1.0",
+  "description": "CLI tool to audit React/TypeScript files for Web3 Accessibility Guidelines (W3AG) violations",
+  "author": "nirholas",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/w3ag.git",
+    "directory": "tools/audit"
+  },
+  "homepage": "https://nirholas.github.io/w3ag/",
+  "bugs": {
+    "url": "https://github.com/nirholas/w3ag/issues"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "web3",
+    "wcag",
+    "w3ag",
+    "audit",
+    "react",
+    "typescript",
+    "ethereum",
+    "defi",
+    "crypto",
+    "screen-reader",
+    "aria"
+  ],
+  "main": "dist/w3ag-audit.js",
+  "types": "dist/w3ag-audit.d.ts",
+  "bin": {
+    "w3ag-audit": "./dist/w3ag-audit.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "audit": "ts-node w3ag-audit.ts",
+    "test": "ts-node w3ag-audit.ts ../.. --no-color",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "ts-node": "^10.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
